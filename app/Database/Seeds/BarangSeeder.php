@@ -1,0 +1,148 @@
+<?php
+
+namespace App\Database\Seeds;
+
+use CodeIgniter\Database\Seeder;
+
+class BarangSeeder extends Seeder
+{
+    public function run()
+    {
+        $data = [
+            [
+                'kode_barang' => 'ELK-001',
+                'nama_barang' => 'Laptop ASUS VivoBook 14',
+                'kategori'    => 'Elektronik',
+                'harga'       => 8500000,
+                'stok'        => 15,
+                'satuan'      => 'unit',
+                'deskripsi'   => 'Laptop ASUS VivoBook 14 inch, RAM 8GB, SSD 512GB, Intel Core i5 Gen 12',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'ELK-002',
+                'nama_barang' => 'Mouse Wireless Logitech M331',
+                'kategori'    => 'Elektronik',
+                'harga'       => 250000,
+                'stok'        => 50,
+                'satuan'      => 'pcs',
+                'deskripsi'   => 'Mouse wireless silent click, koneksi USB receiver, baterai tahan 24 bulan',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'ATK-001',
+                'nama_barang' => 'Kertas HVS A4 80gsm',
+                'kategori'    => 'ATK',
+                'harga'       => 55000,
+                'stok'        => 100,
+                'satuan'      => 'rim',
+                'deskripsi'   => 'Kertas HVS A4 80 gram, 500 lembar per rim, putih cerah untuk fotokopi dan print',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'ATK-002',
+                'nama_barang' => 'Pulpen Pilot G2 0.7mm',
+                'kategori'    => 'ATK',
+                'harga'       => 18000,
+                'stok'        => 200,
+                'satuan'      => 'pcs',
+                'deskripsi'   => 'Pulpen gel Pilot G2 0.7mm, tinta hitam, grip rubber nyaman digenggam',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'ATK-003',
+                'nama_barang' => 'Binder Clip 32mm',
+                'kategori'    => 'ATK',
+                'harga'       => 12000,
+                'stok'        => 80,
+                'satuan'      => 'box',
+                'deskripsi'   => 'Binder Clip 32mm, isi 12 pcs per box, bahan besi anti karat',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'FRN-001',
+                'nama_barang' => 'Meja Kantor L-Shape',
+                'kategori'    => 'Furniture',
+                'harga'       => 2750000,
+                'stok'        => 8,
+                'satuan'      => 'unit',
+                'deskripsi'   => 'Meja kantor model L-Shape, bahan partikle board laminasi, ukuran 120x60x75cm',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'FRN-002',
+                'nama_barang' => 'Kursi Ergonomis Premium',
+                'kategori'    => 'Furniture',
+                'harga'       => 3200000,
+                'stok'        => 5,
+                'satuan'      => 'unit',
+                'deskripsi'   => 'Kursi kantor ergonomis dengan headrest, lumbar support, armrest adjustable',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'ELK-003',
+                'nama_barang' => 'Keyboard Mechanical RGB',
+                'kategori'    => 'Elektronik',
+                'harga'       => 750000,
+                'stok'        => 25,
+                'satuan'      => 'pcs',
+                'deskripsi'   => 'Keyboard mechanical dengan switch blue, backlit RGB, layout TKL',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'PRK-001',
+                'nama_barang' => 'Toolkit Set 40 Pcs',
+                'kategori'    => 'Peralatan',
+                'harga'       => 385000,
+                'stok'        => 12,
+                'satuan'      => 'set',
+                'deskripsi'   => 'Set toolkit lengkap 40 pcs: obeng, tang, kunci pas, palu, dll',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'ELK-004',
+                'nama_barang' => 'Monitor LED 24" FHD',
+                'kategori'    => 'Elektronik',
+                'harga'       => 2100000,
+                'stok'        => 10,
+                'satuan'      => 'unit',
+                'deskripsi'   => 'Monitor LED 24 inch Full HD 1080p, refresh rate 75Hz, port HDMI + VGA',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'MKN-001',
+                'nama_barang' => 'Kopi Arabica Toraja 250gr',
+                'kategori'    => 'Makanan',
+                'harga'       => 85000,
+                'stok'        => 3,
+                'satuan'      => 'pcs',
+                'deskripsi'   => 'Kopi biji Arabica asli Toraja, roasting medium, kemasan 250 gram',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+            [
+                'kode_barang' => 'MNM-001',
+                'nama_barang' => 'Air Mineral 600ml (1 Dus)',
+                'kategori'    => 'Minuman',
+                'harga'       => 48000,
+                'stok'        => 30,
+                'satuan'      => 'box',
+                'deskripsi'   => 'Air mineral kemasan botol 600ml, isi 24 botol per dus',
+                'created_at'  => date('Y-m-d H:i:s'),
+                'updated_at'  => date('Y-m-d H:i:s'),
+            ],
+        ];
+
+        $this->db->table('barang')->insertBatch($data);
+    }
+}
